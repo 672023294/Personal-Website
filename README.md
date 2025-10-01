@@ -32,4 +32,4 @@ The website contains **5 main pages**, all linked to each other:
 ## 💻 How to Run Locally
 1. Clone this repository:
    ```bash
-   git clone https://github.com/[672023294]/[mini-project].git
+   git clone https://github.com/672023294/Personal-Website.git
